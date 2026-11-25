@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MHM Pro Racing | Oficina de motos</title>
+  <meta name="description" content="MHM Pro Racing: oficina de motos e moto peças. Manutenção de baixa a alta cilindrada, com atendimento direto e peças no mesmo lugar.">
+  <meta name="theme-color" content="#141518">
+
+  <!-- Evita o "flash" antes da animação de entrada (removido pelo script.js) -->
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('intro-pending');
+      setTimeout(function () { document.documentElement.classList.remove('intro-pending'); }, 3500);
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Saira+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141518'/%3E%3Cpath d='M10 50 L14 14 L28 10 L32 30 L40 8 L54 14 L52 50 L42 52 L44 26 L36 46 L30 46 L22 24 L20 50Z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Símbolo MHM (estilo grafite da fachada). Definido uma vez e reutilizado com <use>. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="mhm-glyphs" d="
+        M6,94 L12,16 L34,8 L44,46 L58,6 L80,14 L76,92 L58,94 L61,44 L48,80 L38,80 L26,42 L24,92 Z
+        M92,18 L112,10 L112,42 L130,40 L130,8 L150,14 L148,90 L130,94 L130,60 L112,62 L112,96 L90,90 Z
+        M162,94 L168,16 L190,8 L200,46 L214,6 L236,14 L232,92 L214,94 L217,44 L204,80 L194,80 L182,42 L180,92 Z"/>
+      <g id="mhm-mark">
+        <use href="#mhm-glyphs" transform="translate(6 7)" fill="#2a2c30" stroke="#2a2c30" stroke-width="8" stroke-linejoin="miter"/>
+        <use href="#mhm-glyphs" fill="#aeb4bd" stroke="#aeb4bd" stroke-width="8" stroke-linejoin="miter"/>
+        <use href="#mhm-glyphs" fill="#ffffff"/>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- ========== TOPBAR ========== -->
+  <header class="topbar" data-intro>
+    <div class="topbar__inner container">
+      <a class="brand" href="#inicio" data-scroll aria-label="MHM Pro Racing, ir ao início">
+        <svg class="brand__mark" viewBox="-4 0 256 112" aria-hidden="true"><use href="#mhm-mark"/></svg>
+        <span class="brand__name">Pro Racing</span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <a href="#inicio" data-scroll>Início</a>
+        <a href="#servicos" data-scroll>Serviços</a>
+        <a href="#contato" data-scroll>Contato</a>
+        <span class="nav__indicator" aria-hidden="true"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== INÍCIO ========== -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="images/Externa_2.jpg" alt="" data-intro>
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <h1 class="hero__title">
+          <span class="line"><span data-intro>Oficina que entende</span></span>
+          <span class="line"><span data-intro>da paixão por</span></span>
+          <span class="line"><span data-intro>duas rodas.</span></span>
+        </h1>
+
+        <p class="lead" data-intro>
+          A MHM Pro Racing cuida da manutenção da sua moto, de baixa a alta cilindrada, e ainda vende as peças que ela precisa.
+        </p>
+
+        <div class="actions" data-intro>
+          <a class="btn btn--primary" href="https://wa.me/5519983956517" target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i> Chamar no WhatsApp
+          </a>
+          <a class="btn btn--ghost" href="#servicos" data-scroll>Ver serviços</a>
+        </div>
+
+        <div class="team-wrap" data-intro>
+          <h2 class="team-title">Quem cuida da sua moto</h2>
+
+          <div class="team">
+            <article class="card" tabindex="0" role="button" aria-expanded="false" aria-label="Conhecer Marcelo, proprietário">
+              <div class="card__idle" aria-hidden="true">
+                <i class="bi bi-person-fill"></i>
+                <span>Conhecer</span>
+              </div>
+              <div class="card__open">
+                <figure class="card__photo">
+                  <img src="images/Funcionario_1.jpg" alt="Marcelo, proprietário da MHM Pro Racing" loading="lazy">
+                </figure>
+                <div class="card__text">
+                  <h3>Marcelo</h3>
+                  <p class="card__role">Proprietário</p>
+                  <p>Mais de 15 anos de experiência com motos, de baixas a altas cilindradas. Sabe fazer qualquer serviço de manutenção que a sua moto precisar.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" tabindex="0" role="button" aria-expanded="false" aria-label="Conhecer Julia, administradora">
+              <div class="card__idle" aria-hidden="true">
+                <i class="bi bi-person-fill"></i>
+                <span>Conhecer</span>
+              </div>
+              <div class="card__open">
+                <figure class="card__photo">
+                  <img src="images/Funcionario_2.jpg" alt="Julia, administradora da MHM Pro Racing" loading="lazy">
+                </figure>
+                <div class="card__text">
+                  <h3>Julia</h3>
+                  <p class="card__role">Administradora</p>
+                  <p>Cuida do atendimento e do controle de estoque, das compras e das vendas de peças. É com ela que você resolve prazo, orçamento e disponibilidade.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVIÇOS ========== -->
+    <section class="services" id="servicos">
+      <div class="container services__grid">
+        <div class="services__intro">
+          <h2>Serviços</h2>
+          <p>Manutenção completa para motos de baixa a alta cilindrada, feita por quem tem mais de 15 anos de bancada.</p>
+
+          <figure class="services__photo">
+            <img src="images/Externa_3.jpg" alt="Marcelo e Julia na porta da oficina MHM Pro Racing" loading="lazy">
+            <figcaption>Marcelo e Julia, na porta da oficina.</figcaption>
+          </figure>
+
+          <!-- EDITAR: confirme as marcas antes de publicar -->
+          <p class="brands-title">Marcas que fazem parte do dia a dia</p>
+          <ul class="brands">
+            <li>Motul</li><li>K&amp;N</li><li>Pirelli</li><li>Brembo</li><li>NGK</li>
+          </ul>
+        </div>
+
+        <!-- EDITAR: lista de serviços de exemplo -->
+        <ul class="svc-list">
+          <li class="svc">
+            <span class="svc__line" aria-hidden="true"></span>
+            <i class="svc__icon bi bi-clipboard2-check" aria-hidden="true"></i>
+            <div class="svc__body">
+              <h3>Revisão e manutenção preventiva</h3>
+              <p>Checagem completa para a moto rodar segura, do trajeto diário à viagem longa.</p>
+            </div>
+          </li>
+          <li class="svc">
+            <span class="svc__line" aria-hidden="true"></span>
+            <i class="svc__icon bi bi-droplet-half" aria-hidden="true"></i>
+            <div class="svc__body">
+              <h3>Troca de óleo e filtros</h3>
+              <p>Óleo, filtro de óleo e filtro de ar trocados conforme o manual da sua moto.</p>
+            </div>
+          </li>
+          <li class="svc">
+            <span class="svc__line" aria-hidden="true"></span>
+            <i class="svc__icon bi bi-disc" aria-hidden="true"></i>
+            <div class="svc__body">
+              <h3>Freios</h3>
+              <p>Pastilhas, discos, fluido e sangria, para frear com confiança.</p>
+            </div>
+          </li>
+          <li class="svc">
+            <span class="svc__line" aria-hidden="true"></span>
+            <i class="svc__icon bi bi-sliders" aria-hidden="true"></i>
+            <div class="svc__body">
+              <h3>Suspensão e direção</h3>
+              <p>Revisão de garfo, amortecedor, rolamentos e alinhamento.</p>
+            </div>
+          </li>
+          <li class="svc">
+            <span class="svc__line" aria-hidden="true"></span>
+            <i class="svc__icon bi bi-gear-wide-connected" aria-hidden="true"></i>
+            <div class="svc__body">
+              <h3>Transmissão</h3>
+              <p>Kit relação, embreagem e câmbio, com ajuste e lubrificação corretos.</p>
+            </div>
+          </li>
+          <li class="svc">
+            <span class="svc__line" aria-hidden="true"></span>
+            <i class="svc__icon bi bi-lightning-charge" aria-hidden="true"></i>
+            <div class="svc__body">
+              <h3>Elétrica e injeção</h3>
+              <p>Diagnóstico, bateria, velas e sistema de alimentação.</p>
+            </div>
+          </li>
+          <li class="svc">
+            <span class="svc__line" aria-hidden="true"></span>
+            <i class="svc__icon bi bi-bullseye" aria-hidden="true"></i>
+            <div class="svc__body">
+              <h3>Pneus e rodas</h3>
+              <p>Troca, balanceamento e checagem de calibragem e desgaste.</p>
+            </div>
+          </li>
+          <li class="svc">
+            <span class="svc__line" aria-hidden="true"></span>
+            <i class="svc__icon bi bi-box-seam" aria-hidden="true"></i>
+            <div class="svc__body">
+              <h3>Moto peças</h3>
+              <p>Consulte a disponibilidade e peça orçamento direto com a Julia.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== CONTATO / FOOTER ========== -->
+  <footer class="footer" id="contato">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <svg class="footer__mark" viewBox="-4 0 256 112" role="img" aria-label="MHM Pro Racing"><use href="#mhm-mark"/></svg>
+        <p>Oficina que entende da paixão por duas rodas.</p>
+      </div>
+
+      <div class="footer__col">
+        <h2>Contato</h2>
+        <ul>
+          <li><i class="bi bi-telephone" aria-hidden="true"></i> <a href="tel:+5519983956517">(19) 98395-6517</a></li>
+          <li><i class="bi bi-whatsapp" aria-hidden="true"></i> <a href="https://wa.me/5519983956517" target="_blank" rel="noopener">Chamar no WhatsApp</a></li>
+          <li><i class="bi bi-envelope" aria-hidden="true"></i> <a href="mailto:mhmproracing@gmail.com">mhmproracing@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <!-- EDITAR: endereço, horário e link do mapa -->
+      <div class="footer__col">
+        <h2>Localização</h2>
+        <ul>
+          <li><i class="bi bi-geo-alt" aria-hidden="true"></i> <span>Rua Exemplo, 000 – Bairro<br>Cidade – UF</span></li>
+          <li><i class="bi bi-clock" aria-hidden="true"></i> <span>Horário de atendimento: a definir</span></li>
+          <li><i class="bi bi-map" aria-hidden="true"></i> <a href="https://www.google.com/maps" target="_blank" rel="noopener">Abrir no mapa</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <small>© <span id="year">2026</span> MHM Pro Racing. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
