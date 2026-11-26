@@ -4,10 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MHM Pro Racing | Oficina de motos</title>
-  <meta name="description" content="MHM Pro Racing: oficina de motos e moto peças. Manutenção de baixa a alta cilindrada, com atendimento direto e peças no mesmo lugar.">
+  <meta name="description" content="MHM Pro Racing: oficina familiar de motos e moto peças. Revisões, motores, elétrica e manutenção geral para motos de todas as marcas e cilindradas.">
+  <meta property="og:title" content="MHM Pro Racing | Oficina de motos">
+  <meta property="og:description" content="Mais que uma oficina, uma paixão sobre duas rodas.">
+  <meta property="og:image" content="images/Externa_3.jpg">
+  <meta property="og:type" content="website">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "MHM Pro Racing",
+    "description": "Oficina de motos e moto peças. Manutenção para motos de todas as marcas, modelos e cilindradas.",
+    "telephone": "+55 19 98395-6517",
+    "email": "mhmproracing@gmail.com",
+    "image": "images/Externa_3.jpg"
+  }
+  </script>
   <meta name="theme-color" content="#141518">
 
-  <!-- Evita o "flash" antes da animação de entrada (removido pelo script.js) -->
   <script>
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.documentElement.classList.add('intro-pending');
@@ -24,7 +38,6 @@
 </head>
 <body>
 
-  <!-- Símbolo MHM (estilo grafite da fachada). Definido uma vez e reutilizado com <use>. -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <path id="mhm-glyphs" d="
@@ -49,6 +62,7 @@
 
       <nav class="nav" aria-label="Principal">
         <a href="#inicio" data-scroll>Início</a>
+        <a href="#sobre" data-scroll>Sobre</a>
         <a href="#servicos" data-scroll>Serviços</a>
         <a href="#contato" data-scroll>Contato</a>
         <span class="nav__indicator" aria-hidden="true"></span>
@@ -66,24 +80,24 @@
 
       <div class="container hero__inner">
         <h1 class="hero__title">
-          <span class="line"><span data-intro>Oficina que entende</span></span>
-          <span class="line"><span data-intro>da paixão por</span></span>
+          <span class="line"><span data-intro>Mais que uma oficina,</span></span>
+          <span class="line"><span data-intro>uma paixão sobre</span></span>
           <span class="line"><span data-intro>duas rodas.</span></span>
         </h1>
 
         <p class="lead" data-intro>
-          A MHM Pro Racing cuida da manutenção da sua moto, de baixa a alta cilindrada, e ainda vende as peças que ela precisa.
+          Oficina familiar para motos de todas as marcas, modelos e cilindradas, da baixa à alta performance.
         </p>
 
         <div class="actions" data-intro>
           <a class="btn btn--primary" href="https://wa.me/5519983956517" target="_blank" rel="noopener">
             <i class="bi bi-whatsapp" aria-hidden="true"></i> Chamar no WhatsApp
           </a>
-          <a class="btn btn--ghost" href="#servicos" data-scroll>Ver serviços</a>
+          <a class="btn btn--ghost" href="#sobre" data-scroll>Conhecer a oficina</a>
         </div>
 
         <div class="team-wrap" data-intro>
-          <h2 class="team-title">Quem cuida da sua moto</h2>
+          <h2 class="team-title">O casal à frente da oficina</h2>
 
           <div class="team">
             <article class="card" tabindex="0" role="button" aria-expanded="false" aria-label="Conhecer Marcelo, proprietário">
@@ -124,98 +138,143 @@
       </div>
     </section>
 
+    <!-- ========== MOTOS ATENDIDAS ========== -->
+    <section class="fleet has-bg" id="motos" aria-labelledby="fleetTitle" hidden>
+      <div class="sec-bg" aria-hidden="true"><img src="images/Externa_1.jpg" alt="" loading="lazy"></div>
+      <div class="container fleet__head">
+        <h2 class="fleet__title" id="fleetTitle">Motos que já passaram por aqui</h2>
+        <p class="fleet__hint">Passe o mouse para ampliar e clique para ver os detalhes</p>
+      </div>
+      <div class="fleet__viewport">
+        <ul class="fleet__track" id="fleetTrack"></ul>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE ========== -->
+    <section class="about has-bg" id="sobre">
+      <div class="sec-bg" aria-hidden="true"><img src="images/Interior_1.jpg" alt="" loading="lazy"></div>
+      <div class="container about__grid">
+        <blockquote class="about__quote">
+          <p>Sua moto é muito mais do que um meio de transporte: é uma conquista, uma paixão e, muitas vezes, parte da sua história.</p>
+        </blockquote>
+
+        <div class="about__text">
+          <h2>Uma oficina familiar</h2>
+          <p>Somos administrados por um casal que compartilha o mesmo amor pelo mundo das motocicletas e pelo trabalho que realiza.</p>
+          <p>Atendemos motos de todas as marcas, modelos e cilindradas, das de baixa cilindrada às de alta performance. Nosso compromisso é oferecer um serviço de qualidade, com dedicação, responsabilidade, transparência e atenção a cada detalhe.</p>
+          <p>Aqui, cada moto recebe a atenção que merece, e cada cliente é tratado com respeito, honestidade e compromisso. Nosso maior orgulho não é só entregar a moto funcionando perfeitamente, é conquistar a confiança de quem escolhe nosso trabalho.</p>
+        </div>
+      </div>
+
+      <div class="container facts">
+        <div class="fact">
+          <p class="fact__num"><span data-count="15">15</span>+</p>
+          <p class="fact__label">anos de experiência do Marcelo com motos</p>
+        </div>
+        <div class="fact">
+          <p class="fact__num">Todas</p>
+          <p class="fact__label">as marcas, modelos e cilindradas</p>
+        </div>
+        <div class="fact">
+          <p class="fact__num">Direto</p>
+          <p class="fact__label">com os donos, do orçamento à entrega</p>
+        </div>
+      </div>
+    </section>
+
     <!-- ========== SERVIÇOS ========== -->
-    <section class="services" id="servicos">
+    <section class="services has-bg" id="servicos">
+      <div class="sec-bg" aria-hidden="true"><img src="images/Externa_1.jpg" alt="" loading="lazy"></div>
       <div class="container services__grid">
         <div class="services__intro">
           <h2>Serviços</h2>
-          <p>Manutenção completa para motos de baixa a alta cilindrada, feita por quem tem mais de 15 anos de bancada.</p>
+          <p>Trabalhamos com dedicação em cada serviço, de uma simples revisão a uma manutenção completa de motor.</p>
 
           <figure class="services__photo">
             <img src="images/Externa_3.jpg" alt="Marcelo e Julia na porta da oficina MHM Pro Racing" loading="lazy">
             <figcaption>Marcelo e Julia, na porta da oficina.</figcaption>
           </figure>
-
-          <!-- EDITAR: confirme as marcas antes de publicar -->
-          <p class="brands-title">Marcas que fazem parte do dia a dia</p>
-          <ul class="brands">
-            <li>Motul</li><li>K&amp;N</li><li>Pirelli</li><li>Brembo</li><li>NGK</li>
-          </ul>
         </div>
 
-        <!-- EDITAR: lista de serviços de exemplo -->
         <ul class="svc-list">
           <li class="svc">
             <span class="svc__line" aria-hidden="true"></span>
             <i class="svc__icon bi bi-clipboard2-check" aria-hidden="true"></i>
             <div class="svc__body">
-              <h3>Revisão e manutenção preventiva</h3>
-              <p>Checagem completa para a moto rodar segura, do trajeto diário à viagem longa.</p>
+              <h3>Revisões preventivas e corretivas</h3>
+              <p>Para evitar problemas antes que apareçam e resolver os que já existem.</p>
             </div>
           </li>
           <li class="svc">
             <span class="svc__line" aria-hidden="true"></span>
-            <i class="svc__icon bi bi-droplet-half" aria-hidden="true"></i>
+            <i class="svc__icon bi bi-wrench-adjustable" aria-hidden="true"></i>
             <div class="svc__body">
-              <h3>Troca de óleo e filtros</h3>
-              <p>Óleo, filtro de óleo e filtro de ar trocados conforme o manual da sua moto.</p>
+              <h3>Manutenção geral</h3>
+              <p>Cuidado completo para a sua moto rodar sempre bem.</p>
             </div>
           </li>
           <li class="svc">
             <span class="svc__line" aria-hidden="true"></span>
-            <i class="svc__icon bi bi-disc" aria-hidden="true"></i>
+            <i class="svc__icon bi bi-arrow-repeat" aria-hidden="true"></i>
             <div class="svc__body">
-              <h3>Freios</h3>
-              <p>Pastilhas, discos, fluido e sangria, para frear com confiança.</p>
-            </div>
-          </li>
-          <li class="svc">
-            <span class="svc__line" aria-hidden="true"></span>
-            <i class="svc__icon bi bi-sliders" aria-hidden="true"></i>
-            <div class="svc__body">
-              <h3>Suspensão e direção</h3>
-              <p>Revisão de garfo, amortecedor, rolamentos e alinhamento.</p>
+              <h3>Troca e substituição de componentes</h3>
+              <p>Peças desgastadas trocadas com o ajuste certo.</p>
             </div>
           </li>
           <li class="svc">
             <span class="svc__line" aria-hidden="true"></span>
             <i class="svc__icon bi bi-gear-wide-connected" aria-hidden="true"></i>
             <div class="svc__body">
-              <h3>Transmissão</h3>
-              <p>Kit relação, embreagem e câmbio, com ajuste e lubrificação corretos.</p>
+              <h3>Montagem e reparação completa de motores</h3>
+              <p>Do diagnóstico à montagem final.</p>
             </div>
           </li>
           <li class="svc">
             <span class="svc__line" aria-hidden="true"></span>
             <i class="svc__icon bi bi-lightning-charge" aria-hidden="true"></i>
             <div class="svc__body">
-              <h3>Elétrica e injeção</h3>
-              <p>Diagnóstico, bateria, velas e sistema de alimentação.</p>
+              <h3>Manutenção elétrica e diagnóstico</h3>
+              <p>Encontramos a causa do problema, não só o sintoma.</p>
             </div>
           </li>
           <li class="svc">
             <span class="svc__line" aria-hidden="true"></span>
-            <i class="svc__icon bi bi-bullseye" aria-hidden="true"></i>
+            <i class="svc__icon bi bi-sliders" aria-hidden="true"></i>
             <div class="svc__body">
-              <h3>Pneus e rodas</h3>
-              <p>Troca, balanceamento e checagem de calibragem e desgaste.</p>
+              <h3>Regulagens, ajustes e manutenção mecânica</h3>
+              <p>Detalhes que mudam o jeito como a moto responde.</p>
             </div>
           </li>
           <li class="svc">
             <span class="svc__line" aria-hidden="true"></span>
-            <i class="svc__icon bi bi-box-seam" aria-hidden="true"></i>
+            <i class="svc__icon bi bi-speedometer2" aria-hidden="true"></i>
             <div class="svc__body">
-              <h3>Moto peças</h3>
-              <p>Consulte a disponibilidade e peça orçamento direto com a Julia.</p>
+              <h3>Cuidados especiais para todas as cilindradas</h3>
+              <p>Da moto de baixa cilindrada à de alta performance.</p>
             </div>
           </li>
         </ul>
       </div>
     </section>
+
+    <!-- ========== BOAS-VINDAS ========== -->
+    <section class="welcome has-bg">
+      <div class="sec-bg" aria-hidden="true"><img src="images/Externa_3.jpg" alt="" loading="lazy"></div>
+      <div class="container welcome__inner">
+        <div>
+          <h2>Seja bem-vindo à nossa oficina!</h2>
+          <p>Trabalhar com motos é fazer aquilo que amamos, com responsabilidade e coração.</p>
+        </div>
+        <a class="btn btn--primary" href="https://wa.me/5519983956517" target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp" aria-hidden="true"></i> Pedir orçamento
+        </a>
+      </div>
+    </section>
   </main>
 
   <!-- ========== CONTATO / FOOTER ========== -->
-  <footer class="footer" id="contato">
+  <footer class="footer has-bg" id="contato">
+    <div class="sec-bg" aria-hidden="true"><img src="images/Externa_2.jpg" alt="" loading="lazy"></div>
     <div class="container footer__grid">
       <div class="footer__brand">
         <svg class="footer__mark" viewBox="-4 0 256 112" role="img" aria-label="MHM Pro Racing"><use href="#mhm-mark"/></svg>
@@ -231,7 +290,6 @@
         </ul>
       </div>
 
-      <!-- EDITAR: endereço, horário e link do mapa -->
       <div class="footer__col">
         <h2>Localização</h2>
         <ul>
@@ -246,6 +304,36 @@
       <small>© <span id="year">2026</span> MHM Pro Racing. Todos os direitos reservados.</small>
     </div>
   </footer>
+
+  <a class="wa-fab" href="https://wa.me/5519983956517" target="_blank" rel="noopener" aria-label="Chamar a MHM no WhatsApp">
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <!-- ========== MODAL DA MOTO ========== -->
+  <div class="moto-modal" id="motoModal" role="dialog" aria-modal="true" aria-labelledby="mmNome" hidden>
+    <div class="moto-modal__backdrop" data-close></div>
+    <div class="moto-modal__panel">
+      <button class="moto-modal__close" type="button" data-close aria-label="Fechar">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+      <figure class="moto-modal__photo">
+        <img id="mmFoto" src="" alt="">
+      </figure>
+      <div class="moto-modal__info">
+        <p class="moto-modal__tag">Serviço realizado</p>
+        <h3 id="mmNome"></h3>
+        <dl class="moto-modal__list">
+          <div><dt>Modelo</dt><dd id="mmModelo"></dd></div>
+          <div><dt>Ano</dt><dd id="mmAno"></dd></div>
+          <div><dt>Serviço</dt><dd id="mmServico"></dd></div>
+        </dl>
+        <p class="moto-modal__more" id="mmDetalhes"></p>
+        <a class="btn btn--primary moto-modal__cta" href="https://wa.me/5519983956517" target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp" aria-hidden="true"></i> Quero um serviço assim
+        </a>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js" defer></script>
 </body>
