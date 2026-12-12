@@ -10,10 +10,10 @@
     },
     {
       "id": "hornet-carburada",
-      "nome": "Hornet Carburada Enzão",
+      "nome": "Hornet Carburada",
       "fabricante": "Honda",
-      "ano": "",
-      "servico": "",
+      "ano": "2009",
+      "servico": "Trocou tudo",
       "imagem": "images/Serviços/HornetCarburada.jpg"
     },
     {
