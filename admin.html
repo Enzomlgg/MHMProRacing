@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Painel | MHM Pro Racing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Saira+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="bar__inner">
+      <a class="bar__brand" href="index.html">MHM <span>Painel</span></a>
+      <div class="bar__actions">
+        <a class="link" href="index.html" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Ver site</a>
+        <button class="link" id="btn-logout" type="button" hidden><i class="bi bi-box-arrow-right" aria-hidden="true"></i> Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ===== Conexão ===== -->
+    <section class="panel" id="login">
+      <h1>Conectar ao GitHub</h1>
+      <p class="muted">O painel salva as motos direto no repositório do site. Os dados de acesso ficam só neste navegador.</p>
+
+      <form id="form-login" class="form" autocomplete="off">
+        <div class="grid2">
+          <label>Usuário do GitHub
+            <input name="owner" required placeholder="seu-usuario">
+          </label>
+          <label>Repositório
+            <input name="repo" required placeholder="nome-do-repositorio">
+          </label>
+        </div>
+        <div class="grid2">
+          <label>Branch
+            <input name="branch" required value="main">
+          </label>
+          <label>Token de acesso
+            <input name="token" type="password" required placeholder="github_pat_...">
+          </label>
+        </div>
+        <label class="check"><input type="checkbox" name="remember" checked> Lembrar neste computador</label>
+        <button class="btn btn--primary" type="submit">Conectar</button>
+      </form>
+
+      <details class="help">
+        <summary>Como criar o token (uma vez só)</summary>
+        <ol>
+          <li>No GitHub: foto do perfil → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
+          <li><b>Repository access</b>: escolha <b>Only select repositories</b> e marque só o repositório do site.</li>
+          <li><b>Permissions</b> → <b>Repository permissions</b> → <b>Contents</b>: <b>Read and write</b>.</li>
+          <li>Escolha uma validade, gere o token e cole aqui. Ele aparece uma única vez.</li>
+        </ol>
+        <p class="muted">Não compartilhe o token. Quando expirar, é só gerar outro.</p>
+      </details>
+    </section>
+
+    <!-- ===== Lista ===== -->
+    <section id="app" hidden>
+      <div class="app__head">
+        <div>
+          <h1>Motos atendidas</h1>
+          <p class="muted" id="repo-info"></p>
+        </div>
+        <div class="app__btns">
+          <button class="btn btn--ghost" id="btn-reload" type="button"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i> Atualizar</button>
+          <button class="btn btn--primary" id="btn-add" type="button"><i class="bi bi-plus-lg" aria-hidden="true"></i> Adicionar moto</button>
+        </div>
+      </div>
+      <p class="muted note">A ordem daqui é a ordem do carrossel do site. As alterações aparecem no site em cerca de 1 a 2 minutos.</p>
+      <ul class="list" id="list"></ul>
+      <p class="empty" id="empty" hidden>Nenhuma moto cadastrada ainda.</p>
+    </section>
+  </main>
+
+  <!-- ===== Editor ===== -->
+  <dialog class="editor" id="editor">
+    <form id="form-moto" class="form" method="dialog">
+      <h2 id="editor-title">Adicionar moto</h2>
+
+      <div class="photo">
+        <div class="photo__preview" id="photo-preview"><i class="bi bi-image" aria-hidden="true"></i></div>
+        <div>
+          <label class="btn btn--ghost photo__btn">
+            <i class="bi bi-camera" aria-hidden="true"></i> <span id="photo-label">Escolher foto</span>
+            <input type="file" id="photo-input" accept="image/*" hidden>
+          </label>
+          <p class="muted small">A foto é reduzida automaticamente para carregar rápido no site.</p>
+        </div>
+      </div>
+
+      <label>Nome da moto
+        <input name="nome" required placeholder="Ex.: Hornet Carburada" maxlength="80">
+      </label>
+      <div class="grid2">
+        <label>Fabricante
+          <input name="fabricante" placeholder="Ex.: Honda" maxlength="60">
+        </label>
+        <label>Ano
+          <input name="ano" placeholder="Ex.: 2008" maxlength="20">
+        </label>
+      </div>
+      <label>Serviço realizado
+        <textarea name="servico" rows="4" placeholder="Descreva o que foi feito na moto" maxlength="800"></textarea>
+      </label>
+
+      <div class="form__actions">
+        <button class="btn btn--ghost" type="button" id="btn-cancel">Cancelar</button>
+        <button class="btn btn--primary" type="submit">Salvar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="busy" id="busy" hidden><div class="busy__box"><span class="spinner"></span><span id="busy-text">Salvando...</span></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="admin.js" defer></script>
+</body>
+</html>
