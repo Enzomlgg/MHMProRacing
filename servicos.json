@@ -1,6 +1,14 @@
 {
   "servicos": [
     {
+      "id": "srad-10000-mxl60e6w",
+      "nome": "SRAD 10000",
+      "fabricante": "Suzuki",
+      "ano": "2011",
+      "servico": "Revisão geral",
+      "imagem": "images/Serviços/srad-10000-mxl60cv3.jpg"
+    },
+    {
       "id": "hornet-carburada",
       "nome": "Hornet Carburada",
       "fabricante": "Honda",
